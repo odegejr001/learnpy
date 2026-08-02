@@ -1,0 +1,5 @@
+colorama
+pyfiglet
+time
+os
+platform
